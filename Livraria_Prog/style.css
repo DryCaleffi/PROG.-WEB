@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #222 url('Imagens/Livraria_frente.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+header, nav, main {
+  background: rgba(0,0,0,0.6);
+  border-radius: 10px;
+  margin: 20px;
+  padding: 10px;
+}
+
+nav ul {
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+img {
+  border-radius: 10px;
+  max-width: 100%;
+  display: block;
+  margin: 20px auto;
+}
